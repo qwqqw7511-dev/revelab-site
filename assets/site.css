@@ -17,7 +17,7 @@ img{display:block;max-width:100%;height:auto}
 /* nav: 검정·흰 바탕 어디서든 보이게 차이 합성 */
 .nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px var(--pad);mix-blend-mode:difference;color:#fff}
 /* 폰에서 누르기 쉽게: 글자 위치는 그대로 두고 누르는 칸만 키움 (위아래 10px = nav 22px 에서 옮김) */
-.nav a{display:inline-block;padding:10px 2px}
+.nav a{display:inline-block;padding:10px 0}   /* 옆 여백은 0: 360px 폰에서 로고와 메뉴가 붙지 않게(메뉴 사이 14px 간격이 누르는 칸 기준을 채움) */
 .nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.18em}
 .nav .brand img{height:16px;width:auto}
 .nav ul{display:flex;gap:clamp(14px,3vw,40px);list-style:none;font-size:14px}
@@ -92,6 +92,9 @@ img{display:block;max-width:100%;height:auto}
   .no-shot ul{margin-top:16px}
 }
 @media (max-width:420px){.nav .brand span{display:none}}
+/* 320px 폰: 로고가 눌려 찌그러지지 않게 로고·메뉴 간격을 조금 줄임 */
+.nav .brand{flex-shrink:0}
+@media (max-width:350px){.nav .brand img{height:13px}.nav ul{gap:10px}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:1ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}
 }
