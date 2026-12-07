@@ -1,5 +1,7 @@
 /* 레브랩 사이트 공통 스타일 (홈·프로그램 페이지가 함께 씀) */
-@font-face{font-family:"Pretendard";src:url(/assets/pretendard.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* 사이트 글자만 남긴 104KB 글꼴(tools/subset_font.py). 없는 글자가 나오면 그때만 원본 2MB 를 받는다 */
+@font-face{font-family:"Pretendard";src:url(/assets/pretendard-site.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Pretendard Full";src:url(/assets/pretendard.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{
   --black:#000;--white:#fff;--mute:#8d8d93;--line:#2a2a2e;--paper:#fff;--ink:#000;--ink-2:#55555b;--rule:#e3e3e6;
   --violet:#6b3cff;--blue:#1f6bff;--cyan:#38d4ff;--amber:#ffb23e;--rose:#ff4d7d;--red:#c8302c;
@@ -7,7 +9,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font-family:"Pretendard",system-ui,sans-serif;background:var(--black);color:var(--white);-webkit-font-smoothing:antialiased;word-break:keep-all}
+body{font-family:"Pretendard","Pretendard Full",system-ui,sans-serif;background:var(--black);color:var(--white);-webkit-font-smoothing:antialiased;word-break:keep-all}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:2px}
 img{display:block;max-width:100%;height:auto}
