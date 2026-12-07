@@ -1,0 +1,14 @@
+# 공개 사이트 저장소: 사이트에 쓰는 파일만 올린다
+tools/
+assets/kakao-profile-*.png
+*.pdf
+*.xls*
+*.csv
+*.db
+*.sqlite*
+*.zip
+*.bak
+*.key
+*.pem
+*.pfx
+.env*
