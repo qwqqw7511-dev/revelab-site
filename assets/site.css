@@ -61,6 +61,7 @@ img{display:block;max-width:100%;height:auto}
 .how ul{margin-top:16px;padding-left:1.1em;color:var(--ink-2);font-size:16px;line-height:1.75}
 .how li li + li{margin-top:4px}
 .how .key{font-weight:700;color:var(--ink)}
+.how figure.narrow img{width:auto;max-width:min(100%,460px)}
 .how figure img{width:100%;border-radius:10px;border:1px solid #dcdce0;box-shadow:0 30px 60px -36px rgba(20,10,60,.45)}
 /* 화면 사진 없는 단계: 제목 왼쪽, 설명 오른쪽 (사진 있는 단계와 같은 줄 맞춤) */
 .how > li.no-shot .txt{position:static;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(24px,4vw,64px)}
