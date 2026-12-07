@@ -65,7 +65,21 @@
 .plist .what span{display:block;margin-top:8px;color:#c9c9ce;font-size:clamp(15px,1.4vw,17px);line-height:1.6}
 .plist .go{font-weight:600;font-size:15px;white-space:nowrap;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
 
+/* 대표 한마디: 장식 없이 글로만. 왼쪽 좁은 칸에 제목·서명, 오른쪽에 본문 */
+.ceo{padding:clamp(100px,13vw,170px) var(--pad) 0;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(28px,5vw,80px)}
+.ceo h2{font-weight:800;font-size:clamp(28px,3.6vw,44px);letter-spacing:-.02em}
+.ceo .msg p{font-size:clamp(19px,2vw,26px);line-height:1.75;color:#d6d6da;max-width:30em}
+.ceo .msg p + p{margin-top:1.1em}
+.ceo .msg p:first-child{color:#fff;font-weight:700}
+.ceo .sign{margin-top:clamp(36px,4vw,56px);color:var(--mute);font-size:16px}
+.ceo .sign b{display:block;margin-top:4px;color:#fff;font-size:clamp(22px,2.2vw,28px);font-weight:800}
+.biz{grid-column:2;display:grid;grid-template-columns:max-content 1fr;gap:12px 32px;margin-top:clamp(20px,3vw,40px);padding-top:28px;border-top:1px solid var(--line);font-size:16px;line-height:1.6}
+.biz dt{color:var(--mute)}
+.biz dd{color:#d6d6da}
+
 @media (max-width:860px){
+  .ceo{grid-template-columns:1fr}
+  .biz{grid-column:1}
   .steps li{grid-template-columns:clamp(60px,18vw,110px) minmax(0,1fr)}
   .steps .say{grid-column:2}
   .plist a{grid-template-columns:1fr;gap:14px}
@@ -126,6 +140,24 @@
         <span class="go">사용 방법 보기</span>
       </a></li>
     </ul>
+  </section>
+
+  <!-- 초안: SM님 확인 전 문구 -->
+  <section class="ceo" id="about" aria-labelledby="ceo-title">
+    <h2 id="ceo-title">대표 한마디</h2>
+    <div class="msg">
+      <p>레브랩은 보험 현장에서 시작했습니다.</p>
+      <p>진료기록을 한 줄씩 넘겨 보며 고지할 것을 고르고, 보장 엑셀을 분석표에 옮겨 적는 일. 꼭 해야 하지만 매번 같은 일에 고객과 이야기할 시간이 줄어드는 게 아까웠습니다. 그래서 그 일을 대신할 프로그램을 직접 만들었습니다.</p>
+      <p>레브랩의 프로그램은 팀에서 먼저 써 보고, 불편한 점을 고친 뒤에 내놓습니다. 판단은 사람이 하고, 반복은 프로그램이 맡습니다. 그 원칙을 지키겠습니다.</p>
+      <div class="sign">레브랩 대표<b>최민준</b></div>
+    </div>
+    <dl class="biz" aria-label="사업자 정보">
+      <dt>상호</dt><dd>레브랩 REVE LAB</dd>
+      <dt>대표</dt><dd>최민준</dd>
+      <dt>하는 일</dt><dd>보험 설계 업무 프로그램 개발</dd>
+      <!-- 사업자등록번호: 등록증 나오면(12-09 예정) 여기에 <dt>사업자등록번호</dt><dd>…</dd> -->
+      <dt>문의</dt><dd>카카오톡 채널 ‘레브랩’</dd>
+    </dl>
   </section>
 
   <section class="contact" id="contact" aria-labelledby="contact-title">
