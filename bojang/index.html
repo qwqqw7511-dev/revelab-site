@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>전분석 사용 방법 · 레브랩</title>
+<meta name="description" content="보장분석 자동 기입 프로그램 전분석. 설치부터 분석표 만들기, 검토 리포트 보기까지 사용 방법.">
+<meta property="og:title" content="전분석 사용 방법 · 레브랩">
+<meta property="og:description" content="한화 보장 엑셀로 비교분석표를 채우는 전분석 사용 방법.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="http://revelab.co.kr/bojang/">
+<meta property="og:image" content="http://revelab.co.kr/assets/og.png">
+<link rel="preload" href="/assets/pretendard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<nav class="nav" aria-label="주 메뉴">
+  <a class="brand" href="/"><img src="/assets/reve-solid.png" alt="REVE"><span>LAB</span></a>
+  <ul>
+    <li><a href="/#reve">레브랩</a></li>
+    <li><a href="/gmc/">GMC</a></li>
+    <li><a href="/bojang/" aria-current="page">전분석</a></li>
+    <li><a href="/#contact">문의</a></li>
+  </ul>
+</nav>
+
+<main>
+  <header class="p-head on-dark">
+    <p class="kind">보장분석 자동 기입 프로그램</p>
+    <h1>전분석</h1>
+    <p class="lead">한화 보장 엑셀을 넣으면 지점 비교분석표의 ‘비교분석 전 보장’ 칸을 계약별로 채웁니다. 담보를 한 칸씩 옮겨 적던 일을 줄이고, 넣지 못한 담보는 검토 리포트로 따로 알려 줍니다.</p>
+    <div class="cta">
+      <a class="btn solid" href="https://qwqqw7511-dev.github.io/bojang-update/download/%EB%B3%B4%EC%9E%A5%EB%B6%84%EC%84%9D%EC%9E%90%EB%8F%99%EA%B8%B0%EC%9E%85.zip">설치 파일 받기 (zip, 40MB)</a>
+      <a class="btn ghost" href="https://pf.kakao.com/_xobCxmX/chat" target="_blank" rel="noopener">카카오톡으로 문의하기</a>
+    </div>
+  </header>
+
+  <div class="paper">
+    <div class="p-body">
+      <section class="p-sec" aria-labelledby="before-title">
+        <h2 id="before-title">시작하기 전에</h2>
+        <ul class="before">
+          <li><b>Windows PC</b>압축을 풀어 바로 씁니다. 새 버전은 프로그램을 켤 때 받습니다.</li>
+          <li><b>승인된 계정</b>가입 신청 뒤 관리자 승인을 받은 팀원만 씁니다. GMC와 승인이 따로입니다.</li>
+          <li><b>한 계정, 한 PC</b>한 계정은 한 PC에서만 씁니다. 인터넷 연결 없이 쓸 수 있는 기간은 7일입니다.</li>
+        </ul>
+      </section>
+
+      <section class="p-sec" aria-labelledby="how-title">
+        <h2 id="how-title">사용 방법</h2>
+        <p>처음 한 번 설치한 뒤에는 고객마다 3번부터 하면 됩니다.</p>
+        <ol class="how">
+          <li class="no-shot">
+            <div class="txt"><h3>설치하기</h3>
+              <ul>
+                <li><span class="key">설치 파일 받기</span>로 zip 파일을 받아 압축을 풉니다.</li>
+                <li>풀린 <span class="key">보장분석자동기입</span> 폴더를 통째로 C 드라이브 바로 아래(C:\보장분석자동기입)에 둡니다. 바탕화면이나 OneDrive 폴더에는 두지 않습니다.</li>
+                <li>바탕화면에는 바로가기만 둡니다. ‘보장분석자동기입.bat’을 마우스 오른쪽 → 추가 옵션 표시 → 보내기 → 바탕 화면에 바로 가기 만들기.</li>
+              </ul></div>
+          </li>
+          <li class="no-shot">
+            <div class="txt"><h3>가입하고 로그인하기</h3>
+              <ul>
+                <li>바로가기를 더블클릭해 켭니다. 파란 「Windows의 PC 보호」 창이 뜨면 <span class="key">추가 정보 → 실행</span>을 누릅니다.</li>
+                <li>처음이면 <span class="key">가입 신청</span>을 하고, 관리자 승인 뒤 로그인합니다.</li>
+              </ul></div>
+          </li>
+          <li class="no-shot">
+            <div class="txt"><h3>한화 보장 엑셀 넣기</h3>
+              <ul>
+                <li>① 칸에서 한화 보장 엑셀을 고르거나, 파일을 창에 끌어다 놓습니다.</li>
+                <li>엑셀은 ‘다운로드’ 폴더처럼 OneDrive 밖에 받아 둡니다.</li>
+              </ul></div>
+          </li>
+          <li class="no-shot">
+            <div class="txt"><h3>고객 이름과 생년월일 적기</h3>
+              <ul>
+                <li>② 칸에 고객 이름과 생년월일 6자리를 적습니다. 분석표 제목에 “(홍길동님 720315)”처럼 들어갑니다.</li>
+                <li>생년월일로 계약별 만기 나이를 계산하니 꼭 적습니다.</li>
+              </ul></div>
+          </li>
+          <li class="no-shot">
+            <div class="txt"><h3>분석표 만들기</h3>
+              <ul>
+                <li>③ 양식은 그대로 두고 <span class="key">분석표 만들기</span>를 누릅니다.</li>
+                <li>엑셀이 있던 폴더에 ‘…_분석표.xlsx’와 ‘…_분석표_검토리포트.xlsx’가 생깁니다. <span class="key">폴더 열기</span>로 바로 열 수 있습니다.</li>
+                <li>엑셀이 OneDrive 안에 있었다면 결과는 C:\보장분석_결과 폴더에 저장됩니다.</li>
+              </ul></div>
+          </li>
+          <li class="no-shot">
+            <div class="txt"><h3>검토 리포트 확인하기</h3>
+              <ul>
+                <li>‘검토 필요’가 나오면 검토 리포트의 <span class="key">분석표에</span> 칸을 봅니다.</li>
+                <li><span class="key">안 넣음</span>: 분석표에 직접 넣습니다.</li>
+                <li><span class="key">넣음 · 확인</span>: 넣은 값이 맞는지 원본과 비교합니다.</li>
+                <li><span class="key">참고</span>: 읽어 보기만 하면 됩니다. 만기가 지나 뺀 계약 같은 것입니다.</li>
+              </ul></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="p-sec" aria-labelledby="rules-title">
+        <h2 id="rules-title">꼭 지켜 주세요</h2>
+        <ul class="rules">
+          <li><span class="mk no">!</span><span>분석표는 자동으로 채운 자료입니다. 고객에게 보여 주기 전에 검토 리포트와 원본 엑셀로 한 번 더 확인합니다.</span></li>
+          <li><span class="mk no">X</span><span>한화 엑셀과 결과 파일은 고객 정보입니다. OneDrive, 카카오톡 나에게 보내기 같은 인터넷 저장소에 올리지 않습니다.</span></li>
+          <li><span class="mk">O</span><span>다 쓴 한화 엑셀 원본은 지웁니다.</span></li>
+          <li><span class="mk">O</span><span>창 맨 위에 ‘OneDrive 안에 있습니다’ 안내가 나오면 프로그램 폴더를 C:\보장분석자동기입으로 옮깁니다.</span></li>
+        </ul>
+      </section>
+
+      <section class="p-sec" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 것</h2>
+        <div class="faq">
+          <details><summary>GMC 계정으로 바로 쓸 수 있나요</summary><p>아닙니다. 전분석은 승인을 따로 받습니다. 처음 켤 때 가입 신청을 하면 관리자가 승인합니다.</p></details>
+          <details><summary>분석표에 빈칸이 있어요</summary><p>처음 보는 담보명이나 판단이 어려운 담보는 일부러 넣지 않고 검토 리포트에 올립니다. 리포트의 ‘안 넣음’ 줄을 보고 직접 넣어 주세요.</p></details>
+          <details><summary>업데이트는 어떻게 하나요</summary><p>자동입니다. 프로그램을 켤 때 새 버전을 확인하고, 창 맨 아래에 결과가 나옵니다.</p></details>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="contact on-dark" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">전분석을 팀에서 써 보고 싶다면<br>먼저 연락 주세요.</h2>
+    <div class="cta">
+      <a class="btn solid" href="https://qwqqw7511-dev.github.io/bojang-update/download/%EB%B3%B4%EC%9E%A5%EB%B6%84%EC%84%9D%EC%9E%90%EB%8F%99%EA%B8%B0%EC%9E%85.zip">설치 파일 받기 (zip, 40MB)</a>
+      <a class="btn ghost" href="https://pf.kakao.com/_xobCxmX/chat" target="_blank" rel="noopener">카카오톡으로 문의하기</a>
+    </div>
+    <footer class="foot">
+      <div>레브랩<br>대표 최민준<br>© 2026 REVE LAB</div>
+      <img src="/assets/reve-double.png" alt="REVE">
+    </footer>
+  </section>
+</main>
+</body>
+</html>

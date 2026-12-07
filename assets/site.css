@@ -1,0 +1,92 @@
+/* 레브랩 사이트 공통 스타일 (홈·프로그램 페이지가 함께 씀) */
+@font-face{font-family:"Pretendard";src:url(/assets/pretendard.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --black:#000;--white:#fff;--mute:#8d8d93;--line:#2a2a2e;--paper:#fff;--ink:#000;--ink-2:#55555b;--rule:#e3e3e6;
+  --violet:#6b3cff;--blue:#1f6bff;--cyan:#38d4ff;--amber:#ffb23e;--rose:#ff4d7d;--red:#c8302c;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:"Pretendard",system-ui,sans-serif;background:var(--black);color:var(--white);-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:2px}
+img{display:block;max-width:100%;height:auto}
+
+/* nav: 검정·흰 바탕 어디서든 보이게 차이 합성 */
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:22px var(--pad);mix-blend-mode:difference;color:#fff}
+.nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.18em}
+.nav .brand img{height:16px;width:auto}
+.nav ul{display:flex;gap:clamp(14px,3vw,40px);list-style:none;font-size:14px}
+.nav ul a{text-decoration:none;opacity:.8}
+.nav ul a:hover,.nav ul a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:6px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1.5px solid currentColor}
+.btn.solid{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.solid:hover{background:#222}
+.btn.ghost:hover{background:rgba(127,127,127,.12)}
+.on-dark .btn.solid{background:#fff;color:#000;border-color:#fff}
+.on-dark .btn.solid:hover{background:#e6e6e9}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.notice{padding:14px 16px;border-left:3px solid var(--red);background:#fbf1f0;font-size:15px;line-height:1.6;color:#5a1c19}
+
+/* 문의 + 바닥글 */
+.contact{padding:clamp(100px,13vw,170px) var(--pad) 48px;max-width:1280px;margin:0 auto}
+.contact h2{font-weight:800;font-size:clamp(30px,5vw,64px);line-height:1.2;letter-spacing:-.02em}
+.contact .talk{display:inline-block;margin-top:28px;font-size:clamp(20px,2.6vw,32px);font-weight:600;text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:1px}
+.foot{margin-top:clamp(80px,10vw,140px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end;border-top:1px solid var(--line);padding-top:28px;color:var(--mute);font-size:14px;line-height:1.8}
+.foot img{height:26px;width:auto;opacity:.9}
+
+/* 프로그램 소개 페이지 */
+.p-head{padding:clamp(140px,16vw,210px) var(--pad) clamp(70px,9vw,120px);max-width:1280px;margin:0 auto}
+.p-head .kind{font-size:clamp(16px,1.6vw,20px);color:#c9c9ce;font-weight:600}
+.p-head h1{margin-top:14px;font-weight:900;font-size:clamp(80px,14vw,200px);line-height:.85;letter-spacing:-.03em;transform:skewX(-10deg);transform-origin:left bottom}
+.p-head .lead{margin-top:clamp(28px,3vw,40px);font-size:clamp(17px,1.8vw,22px);line-height:1.7;color:#d6d6da;max-width:34em}
+.paper{background:var(--paper);color:var(--ink)}
+.p-body{max-width:1280px;margin:0 auto;padding:clamp(80px,10vw,130px) var(--pad)}
+.p-body h2{font-weight:800;font-size:clamp(28px,3.6vw,44px);letter-spacing:-.02em}
+.p-body h2 + p{margin-top:12px;color:var(--ink-2);font-size:17px;line-height:1.6}
+.p-sec + .p-sec{margin-top:clamp(90px,11vw,150px)}
+
+.before{list-style:none;margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);border-top:1.5px solid var(--ink)}
+.before li{padding:20px 0;font-size:16px;line-height:1.6;color:var(--ink-2)}
+.before b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+
+/* 사용 순서: 실제로 차례가 있는 내용이라 번호를 붙인다 */
+.how{list-style:none;margin-top:36px;counter-reset:step}
+.how > li{counter-increment:step;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(24px,4vw,64px);align-items:start;padding:clamp(36px,5vw,64px) 0;border-top:1px solid var(--rule)}
+.how > li.no-shot{grid-template-columns:minmax(0,1fr)}
+.how h3{display:flex;align-items:baseline;gap:14px;font-size:clamp(21px,2.2vw,27px);font-weight:800;letter-spacing:-.01em}
+.how h3::before{content:counter(step,decimal-leading-zero);font-size:clamp(15px,1.4vw,17px);font-weight:700;color:var(--mute);font-variant-numeric:tabular-nums}
+.how .txt{position:sticky;top:96px}
+.how ul{margin-top:16px;padding-left:1.1em;color:var(--ink-2);font-size:16px;line-height:1.75}
+.how li li + li{margin-top:4px}
+.how .key{font-weight:700;color:var(--ink)}
+.how figure img{width:100%;border-radius:10px;border:1px solid #dcdce0;box-shadow:0 30px 60px -36px rgba(20,10,60,.45)}
+/* 화면 사진 없는 단계: 제목 왼쪽, 설명 오른쪽 (사진 있는 단계와 같은 줄 맞춤) */
+.how > li.no-shot .txt{position:static;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(24px,4vw,64px)}
+.no-shot ul{margin-top:0;max-width:44em}
+
+.rules{list-style:none;margin-top:28px;border-top:1.5px solid var(--ink)}
+.rules li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:16px;line-height:1.6}
+.rules .mk{font-weight:800}
+.rules .mk.no{color:var(--red)}
+.faq{margin-top:28px;border-top:1.5px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{cursor:pointer;padding:20px 0;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:400;font-size:22px;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 22px;color:var(--ink-2);font-size:16px;line-height:1.7;max-width:46em}
+
+@media (max-width:860px){
+  .nav ul{gap:14px;font-size:13px}
+  .before{grid-template-columns:1fr}
+  .how > li{grid-template-columns:1fr}
+  .how .txt{position:static}
+  .how > li.no-shot .txt{grid-template-columns:1fr;gap:0}
+  .no-shot ul{margin-top:16px}
+}
+@media (max-width:420px){.nav .brand span{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:1ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}
+}
