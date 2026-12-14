@@ -12,3 +12,5 @@ assets/kakao-profile-*.png
 *.pem
 *.pfx
 .env*
+# 카카오 채널 「사용법」 답장 버튼에서 여는 안내서 (고객 자료 없음, 2026-12-14)
+!bojang/guide/hanwha-excel-20261214.pdf
